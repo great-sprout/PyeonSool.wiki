@@ -1,3 +1,5 @@
+## 기획 및 설계
+
 ## 팀 규칙
 - [Issue Convention](https://github.com/great-sprout/PyeonSool/wiki/Issue-Convention)
 - [Pull Request Convention](https://github.com/great-sprout/PyeonSool/wiki/Pull-Request-Convention)
