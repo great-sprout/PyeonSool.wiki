@@ -2,7 +2,7 @@
 - [Issue Convention](https://github.com/great-sprout/PyeonSool/wiki/Issue-Convention)
 - [Pull Request Convention](https://github.com/great-sprout/PyeonSool/wiki/Pull-Request-Convention)
 - [Commit Convention](https://github.com/great-sprout/PyeonSool/wiki/Commit-Convention)
-
+- [Branch Strategy](https://github.com/great-sprout/PyeonSool/wiki/Branch-Strategy)
 ---
 
 ## 회의록
