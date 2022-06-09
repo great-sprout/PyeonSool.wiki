@@ -11,7 +11,7 @@
   - `feature` : `type/작업할 내용(영어)`
     - ex) `feat/member-registration`, `chore/backend-setting`, 
     - [Git Convention - type 참고](https://github.com/great-sprout/PyeonSool/wiki/Commit-Convention#type)
-
+- 브랜치 병합은 [Pull Request Convention]()을 참고한다.
 - 참고자료
   - [우린 Git-flow를 사용하고 있어요](https://techblog.woowahan.com/2553/)
   - [Git branch 전략(Git-Flow, Github-Flow, Gitlab-Flow)](https://velog.io/@kw2577/Git-branch-%EC%A0%84%EB%9E%B5)
