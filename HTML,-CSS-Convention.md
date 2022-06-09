@@ -46,7 +46,7 @@
     <div id="wrap">
       <header>
       </header>
-      <!-- container -->
+
       <div id="container">
         <main>
           <article></article>
@@ -58,10 +58,8 @@
 
         <aside></aside>
       </div>
-      <!-- //container -->
-      <!-- footer -->
+
       <footer></footer>
-      <!-- //footer -->
     </div>
   </body>
 </html>
