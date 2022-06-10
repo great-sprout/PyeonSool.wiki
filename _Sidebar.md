@@ -1,6 +1,6 @@
 ## 기획 및 설계
 - [UI](https://github.com/great-sprout/PyeonSool/wiki/UI)
-- IA 문서
+- [IA 문서](https://docs.google.com/spreadsheets/d/1dBHoPnx0ZW7fTJErYahbgifdo6Cz0gsU3wnTDrSoKRw/edit#gid=1034922989)
 - URI 문서
 - 테이블
 - 엔티티 클래스
