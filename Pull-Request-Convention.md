@@ -1,6 +1,6 @@
 - **하나의 Pull Request**는 **하나의 Issue**를 담당한다.
 - Pull Request 등록 전 다음 항목을 **반드시** 체크한다.
-  - Reviewers
+  - Reviews
   - Assignees
   - Development
 - 제목은 담당하는 이슈와 동일하게 작성한다.
