@@ -2,8 +2,8 @@
 - [UI](https://github.com/great-sprout/PyeonSool/wiki/UI)
 - [IA 문서](https://docs.google.com/spreadsheets/d/1dBHoPnx0ZW7fTJErYahbgifdo6Cz0gsU3wnTDrSoKRw/edit#gid=1034922989)
 - URI 문서
-- 테이블
-- 엔티티 클래스
+- [테이블](https://github.com/great-sprout/PyeonSool/blob/develop/pyeonsool-table.png)
+- [엔티티 클래스](https://github.com/great-sprout/PyeonSool/blob/develop/pyeonsool-class.png)
 - [패키지 구조](https://github.com/great-sprout/PyeonSool/wiki/%ED%8C%A8%ED%82%A4%EC%A7%80-%EA%B5%AC%EC%A1%B0)
 ## 팀 규칙
 - [Issue Convention](https://github.com/great-sprout/PyeonSool/wiki/Issue-Convention)
