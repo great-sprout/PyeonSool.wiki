@@ -1,6 +1,7 @@
 ## 기획 및 설계
 - [UI](https://github.com/great-sprout/PyeonSool/wiki/UI)
 - [IA 문서](https://docs.google.com/spreadsheets/d/1dBHoPnx0ZW7fTJErYahbgifdo6Cz0gsU3wnTDrSoKRw/edit#gid=1034922989)
+- [기능 목록](https://github.com/great-sprout/PyeonSool/wiki/%EA%B8%B0%EB%8A%A5-%EB%AA%A9%EB%A1%9D)
 - URI 문서
 - [테이블](https://github.com/great-sprout/PyeonSool/blob/develop/pyeonsool-table.png)
 - [엔티티 클래스](https://github.com/great-sprout/PyeonSool/blob/develop/pyeonsool-class.png)
