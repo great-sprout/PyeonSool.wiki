@@ -23,8 +23,8 @@
 ## 회원이 선호하는 술
 |Method|URI|type|Description|
 |:--|:--|:--|:--|
-|POST|/preffered-alcohols/add|api|[회원이 선호하는 술 추가](#회원이-선호하는-술-추가)|
-|DELETE|/preffered-alcohols/{prefferedAlcoholId}|api|[회원이 선호하는 술 삭제](#회원이-선호하는-술-삭제)|
+|POST|/preferred-alcohols/add|api|[회원이 선호하는 술 추가](#회원이-선호하는-술-추가)|
+|DELETE|/preferred-alcohols/{preferredAlcoholId}|api|[회원이 선호하는 술 삭제](#회원이-선호하는-술-삭제)|
 
 ## 리뷰
 |Method|URI|type|Description|
@@ -74,15 +74,15 @@
 |keyword|List<String>|form|3개 선택|
 
 ## 회원이 선호하는 술 추가
-- `POST /preffered-alcohols/add`
+- `POST /preferred-alcohols/add`
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
 |alcoholId|Long|api||
 
 ## 회원이 선호하는 술 삭제
-- `DELETE /preffered-alcohols/{prefferedAlcoholId}`
+- `DELETE /preferred-alcohols/{preferredAlcoholId}`
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|prefferedAlcoholId|Long|path||
+|preferredAlcoholId|Long|path||
