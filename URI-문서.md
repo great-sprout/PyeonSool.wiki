@@ -80,7 +80,7 @@
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|alcoholId|Long|api||
+|alcoholId|Long|body||
 
 ### Responses
 #### 200 OK
@@ -125,12 +125,14 @@
 
 ### Responses
 #### 200 OK
+
 ## 리뷰 추천/비추천
 - `PATCH/reviews/{reviewId}/recommendation`
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
 |reviewId|Long|path||
+|recommend|ENUM|body||
 
 ### Responses
 #### 200 OK
