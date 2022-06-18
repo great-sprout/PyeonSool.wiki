@@ -29,8 +29,8 @@
 ## 리뷰
 |Method|URI|type|Description|
 |:--|:--|:--|:--|
-|POST|/reviews|form|[리뷰 등록](#리뷰-등록)|
-|POST|/reviews/{reviewId}|form|[리뷰 수정](#리뷰-수정)|
+|POST|/reviews/add|form|[리뷰 등록](#리뷰-등록)|
+|POST|/reviews/{reviewId}/edit|form|[리뷰 수정](#리뷰-수정)|
 |DELETE|/reviews/{reviewId}|api|[리뷰 삭제](#리뷰-삭제)|
 |PATCH|/reviews/{reviewId}/recommendation|api|[리뷰 추천/비추천](#리뷰-추천-비추천)|
 
@@ -73,6 +73,8 @@
 |keywordId|String|path||
 |keyword|List<String>|form|3개 선택|
 
+### Responses
+#### 200 OK
 ## 회원이 선호하는 술 추가
 - `POST /preferred-alcohols/add`
 ### Request Parameters
@@ -80,9 +82,55 @@
 |:--|:--|:--|:--|
 |alcoholId|Long|api||
 
+### Responses
+#### 200 OK
 ## 회원이 선호하는 술 삭제
 - `DELETE /preferred-alcohols/{preferredAlcoholId}`
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
 |preferredAlcoholId|Long|path||
+
+### Responses
+#### 200 OK
+## 리뷰 등록
+- `POST /reviews/add`
+### Request Parameters
+|Name|Type|Param Type|Description|
+|:--|:--|:--|:--|
+|alcoholId|Long|form||
+|grade|Byte|form||
+|content|String|form||
+
+### Responses
+#### 200 OK
+## 리뷰 수정
+- `POST /reviews/{reviewId}/edit`
+### Request Parameters
+|Name|Type|Param Type|Description|
+|:--|:--|:--|:--|
+|reviewId|Long|path||
+|grade|Byte|form||
+|content|String|form||
+
+### Responses
+#### 200 OK
+
+## 리뷰 삭제
+- `DELETE /reviews/{reviewId}`
+### Request Parameters
+|Name|Type|Param Type|Description|
+|:--|:--|:--|:--|
+|reviewId|Long|path||
+
+### Responses
+#### 200 OK
+## 리뷰 추천/비추천
+- `PATCH/reviews/{reviewId}/recommendation`
+### Request Parameters
+|Name|Type|Param Type|Description|
+|:--|:--|:--|:--|
+|reviewId|Long|path||
+
+### Responses
+#### 200 OK
