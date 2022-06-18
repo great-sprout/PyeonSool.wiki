@@ -12,24 +12,36 @@
 ## 키워드
 |Method|URI|type|Description|
 |:--|:--|:--|:--|
-|POST|/keywords/{id}/edit|form|[키워드 수정](#키워드-수정)|
+|POST|/keywords/{keywordId}/edit|form|[키워드 수정](#키워드-수정)|
 
 ## 술
 |Method|URI|type|Description|
 |:--|:--|:--|:--|
-|GET|/alcohols|-|[술 목록 페이지](#술-목록-페이지)|
-|GET|/alcohols/{id}|-|상세 페이지|
+|GET|/alcohols|-|술 목록 페이지|
+|GET|/alcohols/{alcoholId}|-|상세 페이지|
 
 ## 회원이 선호하는 술
 |Method|URI|type|Description|
 |:--|:--|:--|:--|
 |POST|/preffered-alcohols|api|[회원이 선호하는 술 추가](#회원이-선호하는-술-추가)|
-|DELETE|/preffered-alcohols/{id}|api|[회원이 선호하는 술 삭제](#회원이-선호하는-술-삭제)|
+|DELETE|/preffered-alcohols/{prefferedAlcoholId}|api|[회원이 선호하는 술 삭제](#회원이-선호하는-술-삭제)|
 
 ## 리뷰
 |Method|URI|type|Description|
 |:--|:--|:--|:--|
 |POST|/reviews|form|[리뷰 등록](#리뷰-등록)|
-|POST|/reviews/{id}|form|[리뷰 수정](#리뷰-수정)|
-|DELETE|/reviews/{id}|api|[리뷰 삭제](#리뷰-삭제)|
-|PATCH|/reviews/{id}/recommendation|api|[리뷰 추천/비추천](#리뷰-추천-비추천)|
+|POST|/reviews/{reviewId}|form|[리뷰 수정](#리뷰-수정)|
+|DELETE|/reviews/{reviewId}|api|[리뷰 삭제](#리뷰-삭제)|
+|PATCH|/reviews/{reviewId}/recommendation|api|[리뷰 추천/비추천](#리뷰-추천-비추천)|
+
+---
+# Description
+## 회원
+- `POST /members/login`
+### Request Parameters
+|Name|Type|Param Type|Description|
+|:--|:--|:--|:--|
+|userId|String|query|게시물 고유 번호|
+|password|String|query|페이지 인덱스. 0부터 시작.|
+### Responses
+#### 200 OK
