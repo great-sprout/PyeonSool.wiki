@@ -36,12 +36,28 @@
 
 ---
 # Description
-## 회원
+## 로그인
 - `POST /members/login`
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|userId|String|query|게시물 고유 번호|
-|password|String|query|페이지 인덱스. 0부터 시작.|
+|userId|String|form||
+|password|String|form||
+### Responses
+#### 200 OK
+
+## 로그아웃
+- `POST /members/logout`
+### Responses
+#### 200 OK
+
+## 
+- `POST /members/login`
+### Request Parameters
+|Name|Type|Param Type|Description|
+|:--|:--|:--|:--|
+|userId|String|form||
+|password|String|form||
+
 ### Responses
 #### 200 OK
