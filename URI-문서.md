@@ -60,7 +60,7 @@
 |userId|String|form||
 |password|String|form||
 |phoneNumber|String|form||
-|keyword|List<String>|form|3개 선택|
+|keywordId|`List<Long>`|form|3개 선택|
 
 ### Responses
 #### 200 OK
@@ -70,8 +70,8 @@
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|keywordId|String|path||
-|keyword|List<String>|form|3개 선택|
+|keywordId|Long|path||
+|name|`List<String>`|form|3개 선택|
 
 ### Responses
 #### 200 OK
