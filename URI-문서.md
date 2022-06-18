@@ -51,12 +51,14 @@
 ### Responses
 #### 200 OK
 
-## 
-- `POST /members/login`
+## 회원 등록
+- `POST /members/add`
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|userId|String|form||
+||String|form||
+||String|form||
+||String|form||
 |password|String|form||
 
 ### Responses
