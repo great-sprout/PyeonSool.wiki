@@ -2,14 +2,23 @@
 ## 회원
 |Method|URI|type|Description|
 |:--|:--|:--|:--|
+|GET|/members/login|-|[로그인 페이지](#로그인-페이지)|
 |POST|/members/login|form|[로그인](#로그인)|
 |POST|/members/logout|api|[로그아웃](#로그아웃)|
-|POST|/members|form|[회원 등록](#회원-조회)|
+|GET|/members/add|-|[회원가입 페이지](#회원가입-페이지)|
+|POST|/members/add|form|[회원 등록](#회원-등록)|
+|GET|/members/{nickname}|-|[마이 페이지](#마이-페이지)|
 
 ## 키워드
 |Method|URI|type|Description|
 |:--|:--|:--|:--|
 |POST|/keywords/{id}/edit|form|[키워드 수정](#키워드-수정)|
+
+## 술
+|Method|URI|type|Description|
+|:--|:--|:--|:--|
+|GET|/alcohols|-|[술 목록 페이지](#술-목록-페이지)|
+|GET|/alcohols/{id}|-|[상세 페이지](#상세-페이지)|
 
 ## 회원이 선호하는 술
 |Method|URI|type|Description|
