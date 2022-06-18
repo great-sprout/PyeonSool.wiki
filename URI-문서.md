@@ -56,10 +56,11 @@
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-||String|form||
-||String|form||
-||String|form||
+|nickname|String|form||
+|userId|String|form||
 |password|String|form||
+|phoneNumber|String|form||
+|keyword|List<String>|form|3개 선택|
 
 ### Responses
 #### 200 OK
