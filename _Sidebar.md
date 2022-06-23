@@ -22,4 +22,4 @@
 - [2022.06.07 (화)](https://github.com/great-sprout/PyeonSool/wiki/2022.06.07-(%ED%99%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [2022.06.10 (금)](https://github.com/great-sprout/PyeonSool/wiki/2022.06.10-(%EA%B8%88)-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [2022.06.15 (수)](https://github.com/great-sprout/PyeonSool/wiki/2022.06.15-(수)-회의록)
-
+- [2022.06.20 (월)](https://github.com/great-sprout/PyeonSool/wiki/2022.06.20-(월)-회의록)
