@@ -8,6 +8,7 @@
 - [패키지 구조](https://github.com/great-sprout/PyeonSool/wiki/%ED%8C%A8%ED%82%A4%EC%A7%80-%EA%B5%AC%EC%A1%B0)
 - [키워드 종류](https://github.com/great-sprout/PyeonSool/wiki/%ED%82%A4%EC%9B%8C%EB%93%9C-%EC%A2%85%EB%A5%98)
 - [술 데이터](https://docs.google.com/spreadsheets/d/1mAQApKDxCeQLckjITLtQ9Y6AAorQ4zIyiBpuTPXK-rA/edit#gid=854973452)
+---
 ## 팀 규칙
 - [Issue Convention](https://github.com/great-sprout/PyeonSool/wiki/Issue-Convention)
 - [Pull Request Convention](https://github.com/great-sprout/PyeonSool/wiki/Pull-Request-Convention)
