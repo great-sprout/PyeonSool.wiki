@@ -76,7 +76,7 @@
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|alcoholId|Long|body||
+|alcoholId|Long|path||
 
 ### Responses
 #### 200 OK
