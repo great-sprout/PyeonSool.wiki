@@ -19,12 +19,8 @@
 |:--|:--|:--|:--|
 |GET|/alcohols|-|술 목록 페이지|
 |GET|/alcohols/{alcoholId}|-|상세 페이지|
-
-## 회원이 선호하는 술
-|Method|URI|type|Description|
-|:--|:--|:--|:--|
-|POST|/preferred-alcohols/add|api|[회원이 선호하는 술 추가](#회원이-선호하는-술-추가)|
-|DELETE|/preferred-alcohols/{preferredAlcoholId}|api|[회원이 선호하는 술 삭제](#회원이-선호하는-술-삭제)|
+|POST|/alcohols/{alcoholId}/like|api|[회원이 좋아하는 술에 추가](#회원이-좋아하는-술에-추가)|
+|POST|/alcohols/{alcoholId}/dislike|api|[회원이 좋아하는 술 취소](#회원이-좋아하는-술-취소)|
 
 ## 리뷰
 |Method|URI|type|Description|
@@ -75,8 +71,8 @@
 
 ### Responses
 #### 200 OK
-## 회원이 선호하는 술 추가
-- `POST /preferred-alcohols/add`
+## 회원이 좋아하는 술에 추가
+- `POST /alcohols/{alcoholId}/like`
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
@@ -84,12 +80,12 @@
 
 ### Responses
 #### 200 OK
-## 회원이 선호하는 술 삭제
-- `DELETE /preferred-alcohols/{preferredAlcoholId}`
+## 회원이 좋아하는 술 취소
+- `POST /alcohols/{alcoholId}/dislike`
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|preferredAlcoholId|Long|path||
+|alcoholId|Long|path||
 
 ### Responses
 #### 200 OK
