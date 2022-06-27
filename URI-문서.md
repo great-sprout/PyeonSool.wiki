@@ -29,7 +29,9 @@
 |POST|/reviews/{reviewId}/edit|form|[리뷰 수정](#리뷰-수정)|
 |DELETE|/reviews/{reviewId}|api|[리뷰 삭제](#리뷰-삭제)|
 |POST|/reviews/{reviewId}/recommend|api|[리뷰 추천](#리뷰-추천)|
+|DELETE|/reviews/{reviewId}/recommend|api|[리뷰 추천 취소](#리뷰-추천-취소)|
 |POST|/reviews/{reviewId}/not-recommend|api|[리뷰 비추천](#리뷰-비추천)|
+|DELETE|/reviews/{reviewId}/not-recommend|api|[리뷰 비추천 취소](#리뷰-비추천-취소)|
 
 ---
 # Description
@@ -133,8 +135,28 @@
 ### Responses
 #### 200 OK
 
-## 리뷰 추천/비추천
+## 리뷰 추천 취소
+- `DELETE /reviews/{reviewId}/recommend`
+### Request Parameters
+|Name|Type|Param Type|Description|
+|:--|:--|:--|:--|
+|reviewId|Long|path||
+
+### Responses
+#### 200 OK
+
+## 리뷰 비추천
 - `POST /reviews/{reviewId}/not-recommend`
+### Request Parameters
+|Name|Type|Param Type|Description|
+|:--|:--|:--|:--|
+|reviewId|Long|path||
+
+### Responses
+#### 200 OK
+
+## 리뷰 비추천 취소
+- `DELETE /reviews/{reviewId}/not-recommend`
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
