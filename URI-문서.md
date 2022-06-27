@@ -123,13 +123,22 @@
 ### Responses
 #### 200 OK
 
-## 리뷰 추천/비추천
-- `PATCH/reviews/{reviewId}/recommendation`
+## 리뷰 추천
+- `POST /reviews/{reviewId}/recommend`
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
 |reviewId|Long|path||
-|recommendStatus|String|body|YES 또는 NO|
+
+### Responses
+#### 200 OK
+
+## 리뷰 추천/비추천
+- `POST /reviews/{reviewId}/not-recommend`
+### Request Parameters
+|Name|Type|Param Type|Description|
+|:--|:--|:--|:--|
+|reviewId|Long|path||
 
 ### Responses
 #### 200 OK
