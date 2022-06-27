@@ -28,7 +28,8 @@
 |POST|/reviews/add|form|[리뷰 등록](#리뷰-등록)|
 |POST|/reviews/{reviewId}/edit|form|[리뷰 수정](#리뷰-수정)|
 |DELETE|/reviews/{reviewId}|api|[리뷰 삭제](#리뷰-삭제)|
-|PATCH|/reviews/{reviewId}/recommendation|api|[리뷰 추천/비추천](#리뷰-추천비추천)|
+|POST|/reviews/{reviewId}/recommend|api|[리뷰 추천](#리뷰-추천)|
+|POST|/reviews/{reviewId}/not-recommend|api|[리뷰 비추천](#리뷰-비추천)|
 
 ---
 # Description
