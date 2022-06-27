@@ -28,7 +28,7 @@
 |POST|/reviews/add|form|[리뷰 등록](#리뷰-등록)|
 |POST|/reviews/{reviewId}/edit|form|[리뷰 수정](#리뷰-수정)|
 |DELETE|/reviews/{reviewId}|api|[리뷰 삭제](#리뷰-삭제)|
-|PATCH|/reviews/{reviewId}/recommendation|api|[리뷰 추천/비추천](#리뷰-추천-비추천)|
+|PATCH|/reviews/{reviewId}/recommendation|api|[리뷰 추천/비추천](#리뷰-추천비추천)|
 
 ---
 # Description
@@ -128,7 +128,7 @@
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
 |reviewId|Long|path||
-|recommend|ENUM|body||
+|recommendStatus|String|body|YES 또는 NO|
 
 ### Responses
 #### 200 OK
