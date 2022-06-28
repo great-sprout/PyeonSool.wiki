@@ -139,7 +139,7 @@
 ```json
 {
   "likeCount": 20,
-  "dislikeCount": 10,
+  "dislikeCount": 10
 }
 ```
 
