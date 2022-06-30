@@ -12,7 +12,7 @@
 ## 키워드
 |Method|URI|type|Description|
 |:--|:--|:--|:--|
-|POST|/keywords/{keywordId}/edit|form|[키워드 수정](#키워드-수정)|
+|POST|/keywords/edit|form|[키워드 수정](#키워드-수정)|
 
 ## 술
 |Method|URI|type|Description|
@@ -61,7 +61,7 @@
 |userId|String|form||
 |password|String|form||
 |phoneNumber|String|form||
-|keywords|`List<Long>`|form|3개 선택|
+|keywordIds|`List<Long>`|form|3개 선택|
 
 ### Responses
 #### 200 OK
@@ -71,8 +71,7 @@
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|keywordId|Long|path||
-|name|`List<String>`|form|3개 선택|
+|keywordId|`List<Long>`|form|3개 선택|
 
 ### Responses
 #### 200 OK
