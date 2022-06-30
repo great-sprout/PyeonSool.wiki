@@ -61,7 +61,7 @@
 |userId|String|form||
 |password|String|form||
 |phoneNumber|String|form||
-|keywordId|`List<Long>`|form|3개 선택|
+|keywordId|`List<String>`|form|3개 선택|
 
 ### Responses
 #### 200 OK
