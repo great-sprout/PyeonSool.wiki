@@ -33,7 +33,7 @@
 |DELETE|/reviews/{reviewId}/recommend|api|[리뷰 추천 취소](#리뷰-추천-취소)|
 |POST|/reviews/{reviewId}/not-recommend|api|[리뷰 비추천](#리뷰-비추천)|
 |DELETE|/reviews/{reviewId}/not-recommend|api|[리뷰 비추천 취소](#리뷰-비추천-취소)|
-
+|POST|/reviews/add|api|[리뷰 등록](#리뷰-등록)|
 
 ---
 # Description
@@ -178,6 +178,19 @@
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
 |reviewId|Long|path||
+
+### Responses
+#### 200 OK
+
+## 리뷰 등록
+- `POST /reviews/add`
+
+### Request Parameters
+|Name|Type|Param Type|Description|
+|:--|:--|:--|:--|
+|alcoholId|Long|body||
+|grade|Byte|body||
+|content|String|body||
 
 ### Responses
 #### 200 OK
