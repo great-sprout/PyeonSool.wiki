@@ -26,7 +26,7 @@
 |Method|URI|type|Description|
 |:--|:--|:--|:--|
 |POST|/reviews/add|api|[리뷰 등록](#리뷰-등록)|
-|PATCH|/reviews/{reviewId}/edit|form|[리뷰 수정](#리뷰-수정)|
+|PATCH|/reviews/{reviewId}/edit|api|[리뷰 수정](#리뷰-수정)|
 |DELETE|/reviews/{reviewId}|api|[리뷰 삭제](#리뷰-삭제)|
 |GET|/reviews/{reviewId}/recommend|api|[리뷰 추천/비추천 개수 조회](#리뷰-추천비추천-개수-조회)|
 |POST|/reviews/{reviewId}/recommend|api|[리뷰 추천](#리뷰-추천)|
@@ -104,13 +104,13 @@
 ### Responses
 #### 200 OK
 ## 리뷰 수정
-- `POST /reviews/{reviewId}/edit`
+- `PATCH /reviews/{reviewId}/edit`
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
 |reviewId|Long|path||
-|grade|Byte|form||
-|content|String|form||
+|grade|Byte|body||
+|content|String|body||
 
 ### Responses
 #### 200 OK
