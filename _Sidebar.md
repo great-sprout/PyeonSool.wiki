@@ -15,6 +15,7 @@
 - [Commit Convention](https://github.com/great-sprout/PyeonSool/wiki/Commit-Convention)
 - [Branch Strategy](https://github.com/great-sprout/PyeonSool/wiki/Branch-Strategy)
 - [HTML, CSS Convention](https://github.com/great-sprout/PyeonSool/wiki/HTML,-CSS-Convention)
+- [테스트 네이밍](https://github.com/great-sprout/PyeonSool/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%84%A4%EC%9D%B4%EB%B0%8D)
 
 ---
 
