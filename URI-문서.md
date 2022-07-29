@@ -4,7 +4,7 @@
 |:--|:--|:--|:--|
 |GET|/members/login|-|로그인 페이지|
 |POST|/members/login|form|[로그인](#로그인)|
-|POST|/members/logout|api|[로그아웃](#로그아웃)|
+|POST|/members/logout|form|[로그아웃](#로그아웃)|
 |GET|/members/add|-|회원가입 페이지|
 |POST|/members/add|form|[회원 등록](#회원-등록)|
 |GET|/members/{nickname}|-|마이 페이지|
